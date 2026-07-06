@@ -1,17 +1,19 @@
 import "./index.css";
+import React from "react";
 import { Composition } from "remotion";
-import { MyComposition } from "./Composition";
+import { AICommercial } from "./Composition";
+import { FPS, VIDEO_WIDTH, VIDEO_HEIGHT, TOTAL_FRAMES } from "./constants/config";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition
-        id="MyComp"
-        component={MyComposition}
-        durationInFrames={60}
-        fps={30}
-        width={1280}
-        height={720}
+        id="AICommercial"
+        component={AICommercial}
+        durationInFrames={TOTAL_FRAMES}
+        fps={FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
       />
     </>
   );
